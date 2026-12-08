@@ -248,6 +248,10 @@
   "c14-06.jpg",
   "c14-07.jpg"
  ],
+ "08ar": [
+  "r08a-cover.jpg",
+  "r08a.mp4"
+ ],
  "14sc": [
   "c14s-01.jpg",
   "c14s-02.jpg",
@@ -255,8 +259,16 @@
   "c14s-04.jpg",
   "c14s-05.jpg"
  ],
+ "08br": [
+  "r08b-cover.jpg",
+  "r08b.mp4"
+ ],
  "14qc": [
   "c14q-01.jpg"
+ ],
+ "26ar": [
+  "r26a-cover.jpg",
+  "r26a.mp4"
  ],
  "09c": [
   "c09-01.jpg",
@@ -266,6 +278,10 @@
   "c09-05.jpg",
   "c09-06.jpg",
   "c09-07.jpg"
+ ],
+ "26br": [
+  "r26b-cover.jpg",
+  "r26b.mp4"
  ],
  "09sc": [
   "c09s-01.jpg",
