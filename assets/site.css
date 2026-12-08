@@ -276,6 +276,11 @@ a.card:hover{border-color:var(--ink);color:var(--ink)}
   .block,.hub-cat,.faq-cat{margin-top:40px}
   .svc{margin-top:40px;padding-top:24px}
 }
+.note-item .cap .bt{display:block;font-weight:800;color:var(--ink);margin-bottom:6px}
+.note-item .cap .adapt{display:block;margin-top:6px;font-size:12px}
+.note-item .blog-more{font-size:14px;font-weight:700;color:var(--tangerine-text)}
+a.case-link{text-decoration:none;color:inherit}
+.case .case-go{font-size:14px;font-weight:700;color:var(--tangerine-text)}
 
 /* 메인 페이지 (시안_메인_v3 그대로: 섹션 순서·색·카드 모양) */
 .hero-ink{background:var(--ink);color:var(--cream)}
