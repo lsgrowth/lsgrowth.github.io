@@ -289,6 +289,7 @@ a.case-link{text-decoration:none;color:inherit}
 .col .ai-note p{margin:0;font-size:14px;line-height:1.65;color:var(--body)}
 .col .ai-note .d{font-size:12px;font-weight:700;color:var(--tangerine-text)}
 .ai-note a{margin-top:auto;font-size:14px;font-weight:700;color:var(--tangerine-text)}
+.note-item .cap .ai-tag{display:inline-block;padding:0 7px;border:1px solid var(--tangerine-text);border-radius:999px;font-size:11px;font-weight:700;color:var(--tangerine-text)}
 
 /* 메인 페이지 (시안_메인_v3 그대로: 섹션 순서·색·카드 모양) */
 .hero-ink{background:var(--ink);color:var(--cream)}
