@@ -281,6 +281,14 @@ a.card:hover{border-color:var(--ink);color:var(--ink)}
 .note-item .blog-more{font-size:14px;font-weight:700;color:var(--tangerine-text)}
 a.case-link{text-decoration:none;color:inherit}
 .case .case-go{font-size:14px;font-weight:700;color:var(--tangerine-text)}
+.ai-notes{margin:48px 0 8px}
+.ai-notes .ai-lead{font-size:15px;color:var(--body)}
+.ai-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.ai-note{display:flex;flex-direction:column;gap:8px;padding:20px;border:1px solid rgba(17,17,17,.12);border-radius:14px;background:#fff}
+.col .ai-note h3{margin:0;font-size:17px;line-height:1.45}
+.col .ai-note p{margin:0;font-size:14px;line-height:1.65;color:var(--body)}
+.col .ai-note .d{font-size:12px;font-weight:700;color:var(--tangerine-text)}
+.ai-note a{margin-top:auto;font-size:14px;font-weight:700;color:var(--tangerine-text)}
 
 /* 메인 페이지 (시안_메인_v3 그대로: 섹션 순서·색·카드 모양) */
 .hero-ink{background:var(--ink);color:var(--cream)}
